@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <title>テスト等練習サイト</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body class="bg-slate-50 dark:bg-slate-900 transition-colors duration-200">
+  <div id="root"><div class="min-h-screen flex items-center justify-center text-slate-400 font-bold">読み込み中...</div></div>
+
+  <!-- ライブラリ（外部CDNは使わない） -->
+  <script src="js/vendor/react.production.min.js"></script>
+  <script src="js/vendor/react-dom.production.min.js"></script>
+
+  <!-- 教材データ（漢字の問題・英単語CSV） -->
+  <script src="js/data-kanji.js"></script>
+  <script src="data/target1900.js"></script>
+
+  <!-- 共通エンジン（出題・習熟・科目ごとの問題づくり・通信と保存） -->
+  <script src="js/engine-core.js"></script>
+  <script src="js/engine-subjects.js"></script>
+  <script src="js/net-store.js"></script>
+
+  <!-- 画面（src/app.jsx を事前変換したもの） -->
+  <script src="js/app.js"></script>
+</body>
+</html>
